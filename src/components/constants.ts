@@ -1,0 +1,7 @@
+export const LOGO = '/uploads/logo_sinfondo.png'
+export const WA_NUMBER = '584120000000'
+export const WA_DISPLAY = '+58 412 000 0000'
+export const EMAIL = 'info@gavskitchenhome.com'
+export const LOCATION = 'Guadalajara, Jalisco'
+export const INSTAGRAM_URL = 'https://www.instagram.com/gavs.kitchen.home/'
+export const FACEBOOK_URL = 'https://www.facebook.com/gavs.k.h/?locale=es_LA'
